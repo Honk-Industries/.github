@@ -9,6 +9,7 @@ Independent systems research and engineering.
 
 ## Recent projects
 
+- **[iOS 27.3 VoWiFi Handover Failure Analysis](https://github.com/Honk-Industries/ios-vowifi-handover-analysis)** - black-box reconstruction of an active Wi-Fi Calling failure during LTE IMS handover using cross-subsystem telemetry. Identified a destination IPv6 DAD timeout, inconsistent handover readiness states, premature source transport release, registration throttling, and misleading signal-bar presentation. Conducted without source code, private symbols, baseband instrumentation, or vendor engineering access. Underlying root cause remains unresolved.
 - **[Darwin/µ](https://github.com/archpc/darwin-micro)** *(private)* — minimal, source-built ARM64 Darwin distribution on Apple Virtualization.framework. Boots a VZGENERIC XNU kernel to a writable HFS+ root, zsh and tmux, with a custom libSystem and AF_UNIX sockets.
 - **[Hermes/µ](https://github.com/archpc/hermes-micro)** — minimal portable C11 agent runtime using the Nintendo Wii (Broadway, stock IOS58) as its constrained reference platform.
 - **[Hermes Native](https://github.com/archpc/hermes-native)** *(private)* — native macOS SwiftUI/AppKit client for Hermes speaking the existing gateway protocol; prototype with no Electron or web view.
