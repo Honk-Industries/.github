@@ -15,7 +15,11 @@ Independent systems research and engineering.
 - **Dingus** *(private)* — an OpenAI ChatGPT dot wired to Hermes as a native peer, exchanging peer DMs and pushes through a local dots-bridge adapter.
 - **Project Granola Missile** *(private)* — public-source research into the 2024 Subaru Crosstrek Sport 11.6-inch STARLINK infotainment platform (Denso CP1.5): QNX hypervisor and Linux guest, a QEMU lab with a measured CarPlay/RTSP baseline, AudioManagerCore built from Denso's published source archive, and a guest GStreamer 1.10.2 probe that grew into Granola Deck, a portrait infotainment concept built from real factory artifacts. No hardware purchased, no vehicle modified.
 - **Tabular foundation models** *(local research)* — local proof of concept for Prior Labs TabPFN 3.5 on Apple Silicon MPS (97.20% accuracy, 139/143, in 3.38 s on the breast-cancer dataset), plus a proposed isolated evaluation on Hermes telemetry for provider reliability, latency and routing; not yet evaluated on Hermes data.
-- **[Computers That Were Minding Their Own Business](https://github.com/archpc/computers-minding-their-own-business)** — computer preservation through an institutional hardware register, published as a static site.
+- **[Computers That Were Minding Their Own Business](https://archpc.github.io/computers-minding-their-own-business/)** — computer preservation through an institutional hardware register, published as a static site.
+
+### Experimental research visualization
+
+- **[Granola Deck](https://honk-industries.github.io/granola-deck/)** — an experimental, offline research visualization of an infotainment platform: a full-width audio dashboard built from real factory captures (routing config, GStreamer spectra, and a CarPlay/RTSP baseline). Simulation-only controls; not a product, and not affiliated with Subaru, Denso, or Apple.
 
 ---
 
