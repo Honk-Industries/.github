@@ -10,4 +10,4 @@ Independent systems research and engineering.
 
 ---
 
-*Also a vertically integrated Zimbabwean chromite mining and ferrochrome conglomerate. The mining is fictional; the computing is not.*
+*Also a vertically integrated Zimbabwean chromite mining and ferrochrome conglomerate.*
