@@ -13,7 +13,8 @@ Independent systems research and engineering.
 - **[Hermes/µ](https://github.com/archpc/hermes-micro)** — minimal portable C11 agent runtime using the Nintendo Wii (Broadway, stock IOS58) as its constrained reference platform.
 - **[Hermes Native](https://github.com/archpc/hermes-native)** *(private)* — native macOS SwiftUI/AppKit client for Hermes speaking the existing gateway protocol; prototype with no Electron or web view.
 - **Dingus** *(private)* — an OpenAI ChatGPT dot wired to Hermes as a native peer, exchanging peer DMs and pushes through a local dots-bridge adapter.
-- **[Hermes tmux workspace](https://github.com/archpc/hermes-tmux-workspace)** — Hermes subagents as live tmux tabs: one worker per tab, styled transcripts, and an agents overview.
+- **Project Granola Missile** *(private)* — public-source research into the 2024 Subaru Crosstrek Sport 11.6-inch STARLINK infotainment platform (Denso CP1.5): QNX hypervisor and Linux guest, a QEMU lab with a measured CarPlay/RTSP baseline, and AudioManagerCore built from Denso's published source archive. No hardware purchased, no vehicle modified.
+- **Tabular foundation models** *(local research)* — local proof of concept for Prior Labs TabPFN 3.5 on Apple Silicon MPS (97.20% accuracy, 139/143, in 3.38 s on the breast-cancer dataset), plus a proposed isolated evaluation on Hermes telemetry for provider reliability, latency and routing; not yet evaluated on Hermes data.
 - **[Computers That Were Minding Their Own Business](https://github.com/archpc/computers-minding-their-own-business)** — computer preservation through an institutional hardware register, published as a static site.
 
 ---
